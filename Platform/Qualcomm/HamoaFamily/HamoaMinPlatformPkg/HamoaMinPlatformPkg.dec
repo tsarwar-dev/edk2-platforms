@@ -1,0 +1,17 @@
+## @file
+#  Declaration file for HamoaMinPlatformPkg.
+#
+#  Support MinPlatform based boot for HamoaMinPlatformPkg.
+#
+#  Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.<BR>
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+##
+
+[Defines]
+  DEC_SPECIFICATION              = 1.27
+  PACKAGE_NAME                   = HamoaMinPlatformPkg
+  PACKAGE_GUID                   = BC1C9ACE-6EC3-4082-9DDD-C89C1771A537
+  PACKAGE_VERSION                = 1.0
+
+[Guids]
+  gHamoaMinPlatformPkgTokenSpaceGuid                     = { 0xd0e1ad57, 0xeea1, 0x43fe, { 0x8f, 0xc5, 0xb6, 0x7a, 0x3b, 0x99, 0x39, 0x4f } }

@@ -130,6 +130,12 @@ case "$SILICON" in
         PKG_SUFFIX="MinPlatformPkg"
         FD_NAME="NordMinPlatformPkg"
         ;;
+    hamoa)
+        LOAD_ADDR="0xA7000000"
+        QTESTSIGN_VER="v7"
+        PKG_SUFFIX="MinPlatformPkg"
+        FD_NAME="Hamoa"
+        ;;
     *)
         exit_error "Unknown silicon '$SILICON'. Add it to the lookup table in this script."
         ;;
@@ -150,6 +156,7 @@ case "$PKG_NAME" in
     GlymurMinPlatformPkg|GlymurOpenBoardPkg) PKG_SUBDIR="GlymurFamily" ;;
     NordMinPlatformPkg)                      PKG_SUBDIR="NordFamily" ;;
     KodiakMinPlatformPkg)                    PKG_SUBDIR="KodiakFamily" ;;
+    HamoaMinPlatformPkg)                     PKG_SUBDIR="HamoaFamily" ;;
     *)                                       PKG_SUBDIR="" ;;
 esac
 
@@ -183,6 +190,7 @@ $WORKSPACE/edk2-platforms/Platform/Qualcomm:\
 $WORKSPACE/edk2-platforms/Platform/Qualcomm/GlymurFamily:\
 $WORKSPACE/edk2-platforms/Platform/Qualcomm/NordFamily:\
 $WORKSPACE/edk2-platforms/Platform/Qualcomm/KodiakFamily:\
+$WORKSPACE/edk2-platforms/Platform/Qualcomm/HamoaFamily:\
 $WORKSPACE/edk2-platforms/Platform/Qualcomm/Common:\
 $WORKSPACE/edk2-platforms/Silicon/Qualcomm:\
 $WORKSPACE/edk2-platforms/Silicon/Qualcomm/Common:\
